@@ -1,0 +1,1 @@
+*/5 * * * * /home/rishi/sim/normal_activity.sh
